@@ -1,0 +1,13 @@
+# Build-Ordner
+build/
+build-*/
+out/
+
+# Logs und lokale Dateien
+*.log
+.vs/
+.vscode/
+CMakeUserPresets.json
+
+# Spieldateien niemals einchecken
+*.exe
